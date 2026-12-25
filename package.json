@@ -1,0 +1,12 @@
+{
+  "name": "ultimate-fantasy-auction-backend",
+  "version": "1.0.0",
+  "description": "Ultimate Fantasy Auction backend for Render",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

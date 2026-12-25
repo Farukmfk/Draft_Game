@@ -1,0 +1,87 @@
+ULTIMATE FANTASY AUCTION - DEPLOY GUIDE (Tanglish)
+==================================================
+
+ORDER: First BACKEND (Render), apram FRONTEND (Netlify).
+Backend URL kedacha dhaan frontend la paste panna mudiyum.
+
+--------------------------------------------------
+STEP 1: BACKEND - GitHub la podu
+--------------------------------------------------
+Render la file direct-a upload panna mudiyadhu. GitHub repo venum.
+
+1. https://github.com/new open pannu
+2. Repository name: ultimate-fantasy-auction-backend
+3. Public select pannu, Create repository
+4. "uploading an existing file" click pannu
+5. backend.zip extract panni, ulla iruka 2 file upload pannu:
+   - server.js
+   - package.json
+6. Commit changes
+
+--------------------------------------------------
+STEP 2: BACKEND - Render la deploy pannu
+--------------------------------------------------
+1. https://dashboard.render.com open pannu, GitHub vachu login pannu
+2. New > Web Service
+3. Git Provider > un repo select pannu > Connect
+4. Settings ipdi podu:
+   - Name: ultimate-fantasy-auction-backend
+   - Branch: main
+   - Root Directory: (empty vidu)
+   - Runtime: Node
+   - Build Command: npm install
+   - Start Command: npm start
+   - Instance Type: Free
+5. Deploy Web Service click pannu
+6. Konjam wait pannu. Link varum, example:
+   https://ultimate-fantasy-auction-backend.onrender.com
+7. Andha link open panni paaru.
+   "Backend running. OK macha!" vandha backend ready.
+8. Andha link-a copy panni vechuko. Idhu dhaan Backend URL.
+
+NOTE: Free backend 15 minutes use pannala sleep aayidum.
+Next open panna 1 minute wait pannanum. Adhu normal dhaan.
+
+--------------------------------------------------
+STEP 3: FRONTEND - Netlify la deploy pannu
+--------------------------------------------------
+1. https://app.netlify.com/drop open pannu
+2. Login pannu (illana deploy pannitu claim pannalam)
+3. frontend.zip file-a apdiye drag/drop pannu
+   (illa index.html file mattum drop pannalum ok)
+4. Site link varum, example:
+   https://random-name-123.netlify.app
+5. Idhu dhaan un game link. Friends-ku idha anuppu.
+6. Site name change panna: Site settings > Change site name
+
+--------------------------------------------------
+STEP 4: RENDUM CONNECT PANNU (Online Multiplayer)
+--------------------------------------------------
+1. Netlify game link open pannu
+2. Mode: Online Multiplayer select pannu
+3. Backend URL box la Render link paste pannu
+   Example: https://ultimate-fantasy-auction-backend.onrender.com
+4. Un name type pannu, category select pannu
+5. Create Room click pannu. 6 letter code varum.
+6. Friend-um adhe Netlify link open panni,
+   adhe Backend URL paste panni, code type panni Join Room.
+7. Host Start Online Auction click pannu. Game start!
+
+TIP: Friend Backend URL paste panna kashtam na,
+link ipdi anuppu:
+https://un-site.netlify.app/?api=https://un-backend.onrender.com
+Appo Backend URL automatic-a fill aayidum.
+
+--------------------------------------------------
+TEST CHECKLIST
+--------------------------------------------------
+[ ] Render link open panna Backend running varudha?
+[ ] Netlify link open panna game varudha?
+[ ] VS AI mode la bid panna mudiyudha?
+[ ] Create Room code varudha?
+[ ] Vera phone la Join panna mudiyudha?
+[ ] Bid panna rendu phone layum update aagudha?
+[ ] Last player show aagi Confirm varudha?
+[ ] Power Compare winner varudha?
+
+Edhavadhu stop aana, endha step/screen nu sollu. Adha mattum fix pannalam.
